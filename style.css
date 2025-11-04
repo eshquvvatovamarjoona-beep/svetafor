@@ -1,0 +1,45 @@
+.m{
+    text-align: center;
+    margin-top: 50px;
+}
+.div{
+    background-color: black;
+    height: 350px;
+    width: 150px;
+    margin: auto;
+    border-radius: 20px;
+    padding-top: 20px;
+}
+.q{
+    height: 80px;
+    width: 80px;
+    margin: 20px auto;
+    border-radius: 50%;
+    border: 5px solid;
+    background-color: gray;
+}
+.b{
+    height: 80px;
+    width: 80px;
+    margin: 20px auto;
+    border-radius: 50%;
+    background-color: ;
+    border: 5px solid ;
+}
+.d{
+    height: 80px;
+    width: 80px;
+    margin: 20px auto;
+    border-radius: 50%;
+    border: 5px solid;
+
+}
+.q{
+    background-color: red;
+}
+.s{
+    background-color: yellow;
+}
+.y{
+    background-color: green;
+}
